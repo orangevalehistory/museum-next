@@ -20,7 +20,7 @@ export default async function Home() {
             </div>
 
             <p className="text-left text-lg font-bold py-8 px-2">
-              The new Orangevale History Museum fulfills part of the purpose of
+              The Orangevale History Museum fulfills part of the purpose of
               the Orangevale History Project (OHP) which is to preserve,
               chronicle and promote the history of Orangevale, California, and
               educate the community thereof. Thanks to the Orangevale Recreation
