@@ -20,8 +20,8 @@ images:
                     link: '/legacy_wall_form.pdf'
                 },
                 {
-                    image: '../images/carousel/GoGoClub.png',
-                    alt: 'Pink Pussy Kay Go-Go Club',
+                    image: '../images/carousel/TheCrazy.png',
+                    alt: 'The Crazy Californios Diet',
                     link: 'https://orangevalehistorymuseum.org/'
                 }
             ]
